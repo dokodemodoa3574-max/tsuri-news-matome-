@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dokodemodoa3574-max.github.io/tsuri-news-matome-/sitemap.xml
